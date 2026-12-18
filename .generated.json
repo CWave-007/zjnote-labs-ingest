@@ -1,0 +1,264 @@
+{
+ "note": "由 opensource/build_repos.py 从主仓生成，请勿手改；改主仓或 repos.yml 后重跑。",
+ "schema_version": 2,
+ "sha_semantics": "dst_sha256 = 子仓产物哈希（唯一权威，消费方按它复算）；src_sha256 = 主仓源文件当次内容哈希（仅 source/data/vendored）；sha256 为 dst_sha256 的兼容别名（旧消费方仍可读）。",
+ "repo": "labs-ingest",
+ "package": "labs_ingest",
+ "version": "1.54.0",
+ "source_commit": "26403b5f3e57172ad99125b43109e73fab1b7ef5",
+ "source_dirty": false,
+ "deps": [
+  "core",
+  "llm",
+  "reading",
+  "rag",
+  "taxonomy",
+  "survey",
+  "bibverify"
+ ],
+ "actual_deps": [
+  "bibverify",
+  "core",
+  "llm",
+  "rag",
+  "reading",
+  "survey",
+  "taxonomy"
+ ],
+ "allow_upward": [],
+ "patches": [],
+ "files": [
+  {
+   "dst": "src/labs_ingest/__init__.py",
+   "kind": "generated",
+   "dst_sha256": "fac823a51d7156107ca9e4ac64e3fc3e70755962ad7a0d29de97d5090003bd75",
+   "sha256": "fac823a51d7156107ca9e4ac64e3fc3e70755962ad7a0d29de97d5090003bd75"
+  },
+  {
+   "dst": "src/labs_ingest/__main__.py",
+   "kind": "generated",
+   "dst_sha256": "a50c1c3eda92b2512b9da428878586a57538d27e29324c79734c11e2d3c32dd0",
+   "sha256": "a50c1c3eda92b2512b9da428878586a57538d27e29324c79734c11e2d3c32dd0"
+  },
+  {
+   "dst": "src/labs_ingest/arxivmeta.py",
+   "kind": "source",
+   "src": "zjnote/ingest/arxivmeta.py",
+   "src_sha256": "a588c570276fc8b3d9e927339a828c054b765fc5bdc4db9a6daf602fef5ff8d1",
+   "dst_sha256": "a588c570276fc8b3d9e927339a828c054b765fc5bdc4db9a6daf602fef5ff8d1",
+   "sha256": "a588c570276fc8b3d9e927339a828c054b765fc5bdc4db9a6daf602fef5ff8d1"
+  },
+  {
+   "dst": "src/labs_ingest/authors.py",
+   "kind": "source",
+   "src": "zjnote/ingest/authors.py",
+   "src_sha256": "f2555d55205ea8a0b40d154476a55b920027bfcf3d367234f556be8f406d3654",
+   "dst_sha256": "a9d2fef51421fb21dfd6eeac16e2fb6355251f9f0732fc89af1d280c8e26fb80",
+   "sha256": "a9d2fef51421fb21dfd6eeac16e2fb6355251f9f0732fc89af1d280c8e26fb80",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_ingest/bibverify.py",
+   "kind": "source",
+   "src": "zjnote/ingest/bibverify.py",
+   "src_sha256": "79b69478e85472d437721bc735a6724d676a2334ce13bc6623e4394a0228fd8c",
+   "dst_sha256": "973c4d2384c9ae4214dfe57a740288eafa961cb8100301e07e3da5b3c156cedc",
+   "sha256": "973c4d2384c9ae4214dfe57a740288eafa961cb8100301e07e3da5b3c156cedc",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_ingest/classify.py",
+   "kind": "source",
+   "src": "zjnote/ingest/classify.py",
+   "src_sha256": "2eb4e86126029c1c99e3671bddef165feadd05a3bbfd921bd45dd49ef0fca392",
+   "dst_sha256": "eaa3e3b63b62868c2636fdfe2df8ff5fbe69a14d1fe57cdc887e1dfc53732ddc",
+   "sha256": "eaa3e3b63b62868c2636fdfe2df8ff5fbe69a14d1fe57cdc887e1dfc53732ddc",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_ingest/crossref.py",
+   "kind": "source",
+   "src": "zjnote/ingest/crossref.py",
+   "src_sha256": "16bb573c434368864a8da7469b74b8804c01d9008870f97dc47605b3814b0e6b",
+   "dst_sha256": "17fe5a5b7b85eae979b79097688955d214fef7944d3bd9b0a9e3805e9b480dcd",
+   "sha256": "17fe5a5b7b85eae979b79097688955d214fef7944d3bd9b0a9e3805e9b480dcd",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_ingest/doctype.py",
+   "kind": "source",
+   "src": "zjnote/ingest/doctype.py",
+   "src_sha256": "bd800a54c7b0906df88171e749164abd289696b3be0fee5383ab074d938408b0",
+   "dst_sha256": "15e9ea8f6ce254735ab7b3c8b0dd897c3f826d97fdde9937e563647d994237b4",
+   "sha256": "15e9ea8f6ce254735ab7b3c8b0dd897c3f826d97fdde9937e563647d994237b4",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_ingest/enrich.py",
+   "kind": "source",
+   "src": "zjnote/ingest/enrich.py",
+   "src_sha256": "981af227497360b558b46450a23004c4ff768f4126bb5804fcbc688c00433a17",
+   "dst_sha256": "4f78011d7578f54e2c6ea37c2fc76dbb6c8c45c851e7b6f6bc95eb13ee7e986f",
+   "sha256": "4f78011d7578f54e2c6ea37c2fc76dbb6c8c45c851e7b6f6bc95eb13ee7e986f",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_ingest/extract_llm.py",
+   "kind": "source",
+   "src": "zjnote/ingest/extract_llm.py",
+   "src_sha256": "f36a1d8c64e92eefd354d2986f743019851f21dcebfc692aa95256ed5603acab",
+   "dst_sha256": "f36a1d8c64e92eefd354d2986f743019851f21dcebfc692aa95256ed5603acab",
+   "sha256": "f36a1d8c64e92eefd354d2986f743019851f21dcebfc692aa95256ed5603acab"
+  },
+  {
+   "dst": "src/labs_ingest/import_.py",
+   "kind": "source",
+   "src": "zjnote/ingest/import_.py",
+   "src_sha256": "50ad14762dad78eeec1c2aff28c00ed3d763bd8b32285a99dfec0907d6d4f227",
+   "dst_sha256": "eb568ed431a3d55b6b9be8631f65e2d559b9ca5d10d5b3375c87bf48e9820cfa",
+   "sha256": "eb568ed431a3d55b6b9be8631f65e2d559b9ca5d10d5b3375c87bf48e9820cfa",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_ingest/metadata.py",
+   "kind": "source",
+   "src": "zjnote/ingest/metadata.py",
+   "src_sha256": "9cc0d475d787852f25b6cceefe4c67c9ce0721d447309099f4a5061a82e54e50",
+   "dst_sha256": "071fe40e7470358179ebc35002ee830f880c86d4340b161c2d5c0fdd63569c27",
+   "sha256": "071fe40e7470358179ebc35002ee830f880c86d4340b161c2d5c0fdd63569c27",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_ingest/note_fix.py",
+   "kind": "source",
+   "src": "zjnote/ingest/note_fix.py",
+   "src_sha256": "0afce1e22b7624e5cfda068fffa694353d8974b2603ad6df4c525fd7e284ae09",
+   "dst_sha256": "5e78b6a149bcfabf1b621c5dc94a280bf6a11f252b18f8dc8f39c26148bdd21e",
+   "sha256": "5e78b6a149bcfabf1b621c5dc94a280bf6a11f252b18f8dc8f39c26148bdd21e",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_ingest/notes/__init__.py",
+   "kind": "source",
+   "src": "zjnote/notes/__init__.py",
+   "src_sha256": "7947d41ce3d976d31e63728b7b69d6d37312aa72bc80af269069cfd991707db6",
+   "dst_sha256": "7947d41ce3d976d31e63728b7b69d6d37312aa72bc80af269069cfd991707db6",
+   "sha256": "7947d41ce3d976d31e63728b7b69d6d37312aa72bc80af269069cfd991707db6"
+  },
+  {
+   "dst": "src/labs_ingest/notes/service.py",
+   "kind": "source",
+   "src": "zjnote/notes/service.py",
+   "src_sha256": "a8bf5573aa97462b49fbca18835b8dde09d7f8e5c18659de5abbf6d44eb836a9",
+   "dst_sha256": "a909354c5341c9e684ec1bf7906599c949d3b989e9141e55de3d231c88058116",
+   "sha256": "a909354c5341c9e684ec1bf7906599c949d3b989e9141e55de3d231c88058116",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_ingest/notes_gen.py",
+   "kind": "source",
+   "src": "zjnote/ingest/notes_gen.py",
+   "src_sha256": "2389ec9c50d2641edd52cf0a4c6d2ecf5561204b53d0a373658ba6f46f3dc425",
+   "dst_sha256": "3a3e41696dc4fb2291f9eb9ff4036a871fc23661a31381e33a44547748ab938f",
+   "sha256": "3a3e41696dc4fb2291f9eb9ff4036a871fc23661a31381e33a44547748ab938f",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_ingest/published.py",
+   "kind": "source",
+   "src": "zjnote/ingest/published.py",
+   "src_sha256": "83bc848b9fb9b7e63caea839529afadee6d262bb29adf821b39b5f041fdb083d",
+   "dst_sha256": "664036815ad57ea0342caf5b2c172f7bf4d598974d3a097960f55e9b6a657d8c",
+   "sha256": "664036815ad57ea0342caf5b2c172f7bf4d598974d3a097960f55e9b6a657d8c",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_ingest/rehome.py",
+   "kind": "source",
+   "src": "zjnote/ingest/rehome.py",
+   "src_sha256": "4cb6b497718d4cb3a653eda1ddb0d713d58455c6d3a8fec1e18d9ae6e603814f",
+   "dst_sha256": "a91708409d57e87bb36394fe33c06921da49f99fd8c94eadada3edae303c0b13",
+   "sha256": "a91708409d57e87bb36394fe33c06921da49f99fd8c94eadada3edae303c0b13",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_ingest/relocate.py",
+   "kind": "source",
+   "src": "zjnote/ingest/relocate.py",
+   "src_sha256": "fc6721fd4b439ec45dae2732cac5fba5768f4b622692bc6786ff366092509dd8",
+   "dst_sha256": "4ff33050ff9c66a9c36730e3381bf66f73d792c42119ffbf9beed50fed277a1a",
+   "sha256": "4ff33050ff9c66a9c36730e3381bf66f73d792c42119ffbf9beed50fed277a1a",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_ingest/remove.py",
+   "kind": "source",
+   "src": "zjnote/ingest/remove.py",
+   "src_sha256": "528421e90b3f505588e5b2064485f9b7f07e7fb002582739479f3657e2c31345",
+   "dst_sha256": "53a5b668e7a642fb6c38ea97a5485817f5eb31235fa0afce540c7469c87ca4f3",
+   "sha256": "53a5b668e7a642fb6c38ea97a5485817f5eb31235fa0afce540c7469c87ca4f3",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_ingest/repair.py",
+   "kind": "source",
+   "src": "zjnote/ingest/repair.py",
+   "src_sha256": "7206b9c9ea52b6b588ad79f7334c3712bc16ad88635f779c0a2318064f64e625",
+   "dst_sha256": "a4b36c26cb54827e51b9477722fc34a0e961160f38aa862193f92f03ebacc953",
+   "sha256": "a4b36c26cb54827e51b9477722fc34a0e961160f38aa862193f92f03ebacc953",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_ingest/seed_collections.py",
+   "kind": "source",
+   "src": "zjnote/ingest/seed_collections.py",
+   "src_sha256": "b5e722fe70cab2c5742dae308558f0de3fabbf1d35e97f1581dd39358cac2e13",
+   "dst_sha256": "98e755c92e3cf5fd68bb461230670c713b4f26b2e5e302187dde28335a8fa398",
+   "sha256": "98e755c92e3cf5fd68bb461230670c713b4f26b2e5e302187dde28335a8fa398",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_ingest/taxonomy.py",
+   "kind": "source",
+   "src": "zjnote/ingest/taxonomy.py",
+   "src_sha256": "20b6482a66547bd39d13999d9b630e70e3918035d8891174424ff84c3e1a28d3",
+   "dst_sha256": "20b6482a66547bd39d13999d9b630e70e3918035d8891174424ff84c3e1a28d3",
+   "sha256": "20b6482a66547bd39d13999d9b630e70e3918035d8891174424ff84c3e1a28d3"
+  },
+  {
+   "dst": "src/labs_ingest/titlefix.py",
+   "kind": "source",
+   "src": "zjnote/ingest/titlefix.py",
+   "src_sha256": "8ff3af28253510a01bdf09598a3885e4396cfe1aed62162bdc05e010e3776ca7",
+   "dst_sha256": "8ff3af28253510a01bdf09598a3885e4396cfe1aed62162bdc05e010e3776ca7",
+   "sha256": "8ff3af28253510a01bdf09598a3885e4396cfe1aed62162bdc05e010e3776ca7"
+  },
+  {
+   "dst": "src/labs_ingest/year.py",
+   "kind": "source",
+   "src": "zjnote/ingest/year.py",
+   "src_sha256": "6bcf218f95eafba18fe7e7b69d03138f1ea5a8625e7d38413ac74688775f4bf6",
+   "dst_sha256": "75751bad0949fa0c78d99673adf444b4e73410876aaf5d734a7f78eaaf71fd65",
+   "sha256": "75751bad0949fa0c78d99673adf444b4e73410876aaf5d734a7f78eaaf71fd65",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_ingest/zip_in.py",
+   "kind": "source",
+   "src": "zjnote/ingest/zip_in.py",
+   "src_sha256": "dde656fbc91575346723ef7305ce50655bd0daf2427acf9d1a6893352133b812",
+   "dst_sha256": "0f997872afaf7c47d9b1027af3d48cf1994aa31d24f258e60f2982fa8e233faf",
+   "sha256": "0f997872afaf7c47d9b1027af3d48cf1994aa31d24f258e60f2982fa8e233faf",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_ingest/zotero.py",
+   "kind": "source",
+   "src": "zjnote/ingest/zotero.py",
+   "src_sha256": "1a475883782a37ea195f32113990ca42d9993c347e2ac531f5966752900dc7f7",
+   "dst_sha256": "1afa0da4043fa8fdafcbfc545ade79c33d59b0fa8c4b49459d8bd4c2c8cf6ff7",
+   "sha256": "1afa0da4043fa8fdafcbfc545ade79c33d59b0fa8c4b49459d8bd4c2c8cf6ff7",
+   "rewritten": true
+  }
+ ]
+}
